@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration foam</title>
+</head>
+<body bgcolor="pink">
+ <center><font color="red"><h1>Registration Form</h1></font></center>
+<fieldset>
+    <legend>Student Information</legend>
+<form>
+<font size="5" face="arial">First Name:</font><br>
+<input type="text" placeholder="e.g sadia" name="First Name:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Last Name:</font><br>
+<input type="text" placeholder="e.g shoukat" name="Last Name:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">
+<label for="date">Date of Birth:</label>
+<input type="date" >
+</font>
+<br><br>
+<font size="5" face="arial">
+<label for="gender">Gender:</label>
+<input type="radio" value="Male" name="gender">Male
+<input type="radio" value="Female" name="gender" >Females
+<input type="radio" value="Other" name="gender">Other
+</font>
+<br><br>
+<font size="5" face="arial">CNIC/B-form no:</font><br>
+<input type="text" placeholder="42201-32390857" name="CNIC/B-form no:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Religion:</font><br>
+<input type="text" placeholder="Islam" name="Religion:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Nationality:</font><br>
+<input type="text" placeholder="pakistani" name="Nationality:" required size="30" maxlength="20" minlength="3">
+<br><br>
+</fieldset>
+<fieldset>
+    <legend>Contact Information</legend>
+<font size="5" face="arial">Email Address:</font><br>
+<input type="text" placeholder="you@example.com" name="Email Address:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Contact Number:</font><br>
+<input type="text" placeholder="+923219202589" name="Contact Number:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Address:</font><br>
+<input type="text" placeholder="Apartment,info,Floor" name="Address:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">Area:</font><br>
+<input type="text" placeholder="Clifton" name="Area:" required size="30" maxlength="20" minlength="3">
+<br><br>
+<font size="5" face="arial">
+<select name="city">
+<option value="Karachi">Karachi</option>
+<option value="Islamabad">Islamabad</option>
+<option value="Lahore">Lahore</option>
+<option value="Peshawar">Peshawar</option>
+<option value="Skardu">Skardu</option>
+</select>
+</font>
+<br><br>
+<label for="Upload Photo">Upload Photo</label>
+<input type="radio" value="Yes" name="Yes">Yes
+<input type="radio" value="no" name="No">No
+<br><br>
+<input type="file">
+<br><br>
+<button type="submit">Submit</button>
+</form>
+</fieldset>
+</body>
+</html>
